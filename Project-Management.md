@@ -40,6 +40,8 @@
 | [#32](https://github.com/AnilBASARAN/SWE573-SoftwareDevelopmentAssignment/pull/32) | `deliverables/` folder |
 | [#33](https://github.com/AnilBASARAN/SWE573-SoftwareDevelopmentAssignment/pull/33) | Units for weight and volume |
 | [#34](https://github.com/AnilBASARAN/SWE573-SoftwareDevelopmentAssignment/pull/34) | CI: run tests on every push and pull request |
+| [#40](https://github.com/AnilBASARAN/SWE573-SoftwareDevelopmentAssignment/pull/40) · [#41](https://github.com/AnilBASARAN/SWE573-SoftwareDevelopmentAssignment/pull/41) | Demo video window on the home page (after the code freeze) |
+| [#42](https://github.com/AnilBASARAN/SWE573-SoftwareDevelopmentAssignment/pull/42) | Final report, AI usage and test results in `deliverables/` |
 
 ## Practices
 

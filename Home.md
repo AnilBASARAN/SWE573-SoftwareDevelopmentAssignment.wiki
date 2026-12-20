@@ -14,6 +14,8 @@ A location-based web application where travellers discover handmade and traditio
 | 🔑 Test users | `demo` / `CraftDemo2026!` (owns the sample crafts) · `traveler` / `CraftDemo2026!` (second user) |
 | 📘 API documentation | [Swagger UI](https://local-craft-guide.onrender.com/api/docs/) · [ReDoc](https://local-craft-guide.onrender.com/api/redoc/) · [OpenAPI export](https://github.com/AnilBASARAN/SWE573-SoftwareDevelopmentAssignment/blob/main/deliverables/api/openapi.yaml) |
 | 🏷️ Release | [v0.9 (final pre-release)](https://github.com/AnilBASARAN/SWE573-SoftwareDevelopmentAssignment/releases/tag/v0.9) · [0.2.0-beta (MVP)](https://github.com/AnilBASARAN/SWE573-SoftwareDevelopmentAssignment/releases/tag/milestone-2) |
+| 📄 **Final report** | [Basaran_LocalCraftGuide_Final_Report.pdf](https://github.com/AnilBASARAN/SWE573-SoftwareDevelopmentAssignment/blob/main/deliverables/Basaran_LocalCraftGuide_Final_Report.pdf) (signed) |
+| 🎬 Demo video | https://local-craft-guide.onrender.com/demo/local-craft-demo.mp4 (4 min 38 s) |
 | 📦 All deliverables | [[Deliverables]] |
 | 💻 Source code | [Repository](https://github.com/AnilBASARAN/SWE573-SoftwareDevelopmentAssignment) · [[Code Map]] (where everything is) |
 

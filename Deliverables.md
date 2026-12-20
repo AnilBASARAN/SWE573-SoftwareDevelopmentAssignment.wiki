@@ -19,8 +19,8 @@ Final milestone deliverables of the Local Craft Discovery Guide. The same list i
 
 | Deliverable | Link |
 | --- | --- |
-| Final report (PDF) | _added to [deliverables/](https://github.com/AnilBASARAN/SWE573-SoftwareDevelopmentAssignment/tree/main/deliverables) when submitted (due 11 Dec 2026)_ |
-| Demo video (≤ 5 min) | _linked here when recorded_ |
+| **Final report** (signed, PDF) | [Basaran_LocalCraftGuide_Final_Report.pdf](https://github.com/AnilBASARAN/SWE573-SoftwareDevelopmentAssignment/blob/main/deliverables/Basaran_LocalCraftGuide_Final_Report.pdf) |
+| Demo video (≤ 5 min) | https://local-craft-guide.onrender.com/demo/local-craft-demo.mp4 (4 min 38 s) · [file in the repository](https://github.com/AnilBASARAN/SWE573-SoftwareDevelopmentAssignment/blob/main/frontend/public/demo/local-craft-demo.mp4) |
 
 ## 3. API documentation
 
